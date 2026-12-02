@@ -67,6 +67,7 @@ label,
 
 input {
   flex: 1;
+  min-width: 0;
   background-color: #ffffff;
   border: 1px solid #bae6fd;
   border-radius: 8px;
@@ -164,4 +165,30 @@ button[type="submit"]:hover {
 .contador-item strong {
   font-size: 1.15rem;
   color: #1e293b;
+}
+
+/* Adaptação para telas de celular */
+@media (max-width: 540px) {
+  body {
+    padding: 20px 12px;
+    align-items: flex-start;
+  }
+
+  .card {
+    padding: 18px;
+  }
+
+  .input-group {
+    flex-direction: column;
+  }
+
+  button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+  }
+
+  .contadores {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
 }
