@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compressão RLE - Simulador</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="C.js" defer></script>
+</head>
+<body>
+
+  <main class="container">
+    <header class="topo">
+      <h1>Compressão RLE</h1>
+      <p class="subtitulo">Simulador visual de Run-Length Encoding</p>
+    </header>
+
+    <section class="card">
+      <form id="formRLE" novalidate>
+        <label for="entrada">Digite uma sequência de caracteres (sem espaços):</label>
+        <div class="input-group">
+          <input type="text" id="entrada" placeholder="Ex: AAAABBBCCAAAA" maxlength="999" autocomplete="off" autofocus>
+          <button type="submit" id="btnComprimir">Comprimir</button>
+        </div>
+        <p id="feedbackRLE" class="feedback-rle"></p>
+      </form>
+
+      <div class="bloco-resultado">
+        <span class="label-bloco">Sequência comprimida:</span>
+        <div class="box-resultado" id="saida"></div>
+      </div>
+
+      <div class="bloco-contadores">
+        <span class="label-bloco">Contadores de desempenho:</span>
+        <div class="contadores">
+          <div class="contador-item">
+            <span>Tamanho da entrada</span>
+            <strong id="tamanho">0 caracteres</strong>
+          </div>
+          <div class="contador-item">
+            <span>Comparações</span>
+            <strong id="comparacoes">0</strong>
+          </div>
+          <div class="contador-item">
+            <span>Passos</span>
+            <strong id="passos">0</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
